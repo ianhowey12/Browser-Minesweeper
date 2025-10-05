@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Minesweeper</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body oncontextmenu="return false;">
+        <img src="mine.bmp" alt="#" id="mine" hidden="true">
+        <img src="flag.bmp" alt="F" id="flag" hidden="true">
+        <img src="square.bmp" alt=" " id="square" hidden="true">
+        <img src="n0.bmp" alt="0" id="n0" hidden="true">
+        <img src="n1.bmp" alt="1" id="n1" hidden="true">
+        <img src="n2.bmp" alt="2" id="n2" hidden="true">
+        <img src="n3.bmp" alt="3" id="n3" hidden="true">
+        <img src="n4.bmp" alt="4" id="n4" hidden="true">
+        <img src="n5.bmp" alt="5" id="n5" hidden="true">
+        <img src="n6.bmp" alt="6" id="n6" hidden="true">
+        <img src="n7.bmp" alt="7" id="n7" hidden="true">
+        <img src="n8.bmp" alt="8" id="n8" hidden="true">
+
+        <input type="file" id="fileLoad" hidden="true" />
+        <button id="fileSave" hidden="true" onclick="handleFileSave()">Save File</button>
+        
+        <canvas hidden="true" id="imageCanvas"></canvas>
+        <canvas id="c"></canvas>
+
+        <script src="header.js"></script>
+        <script src="update.js"></script>
+        <script src="draw.js"></script>
+        <script src="misc.js"></script>
+        <script src="events.js"></script>
+        <script src="main.js"></script>
+    </body>
+</html>
